@@ -1,21 +1,32 @@
-# Savoirfaire Clone Project
+# Savoir Faire: Landing Experience Recreation
 
-This project is a clone of the award-winning site [Savoirfaire NYC](https://www.savoirfaire.nyc), recreated to showcase my web development skills using Next.js and SCSS. It is strictly for educational purposes to demonstrate coding capabilities and understand modern web technologies.
+**A pixel-and-motion study: recreating the animated landing and preloader of the Savoir Faire website with Next.js, GSAP and Framer Motion.**
 
-## Demo
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?logo=greensock&logoColor=black)
+![Sass](https://img.shields.io/badge/Sass-CC6699?logo=sass&logoColor=white)
 
-You can view the live demo of the project here: [Savoirfaire Clone Demo](https://savoirfaire-clone-git-main-kalpchaudharys-projects.vercel.app/)
+Built to practise production-grade front-end animation: timeline orchestration, preloaders, media handling and responsive layout.
 
-## Note
+## What it covers
 
-This project has been developed for educational purposes only and is not intended for commercial use. The live demo is a representation of my learning and is not associated with the official Savoirfaire NYC site.
+- **Preloader** with an orchestrated exit animation
+- **Landing sequence** driven by GSAP timelines (`anime.ts` modules per component)
+- **Reusable image and video components**
+- **SCSS modules** for scoped styles
 
-## Getting Started
-
-To run this project locally, clone the repository and install the required dependencies.
+## Run locally
 
 ```bash
 git clone https://github.com/KalpChaudhary/savoirfaire-clone.git
 cd savoirfaire-clone
 npm install
 npm run dev
+```
+
+> A learning project. It is not affiliated with Savoir Faire, and all original branding and assets belong to their owners.
+
+---
+
+Built by [Kalp Chaudhary](https://github.com/KalpChaudhary).
